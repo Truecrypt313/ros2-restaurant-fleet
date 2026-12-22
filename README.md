@@ -10,7 +10,7 @@ Drei Serviceroboter bedienen je fünf Tische. Ein vierter Roboter übernimmt in 
 
 Zwei Roboter standen vor der Küche, ohne ihr Ziel zu bestätigen. Der DWB-Regler konnte schon bei 25 cm Abstand zur Enddrehung wechseln, während die Zielprüfung 13 cm verlangte. Mit 20 cm für die Drehung und 25 cm für die Zielprüfung funktionierte die Abholung im Live-Test.
 
-![Blau, Grün und Rot auf getrennten Servicefahrten zwischen den Tischreihen](docs/service.webp)
+![Vier Roboter im Restaurant mit drei Servicebereichen und violetter Küchenspur](docs/service.webp)
 
 ## Technik
 
